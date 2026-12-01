@@ -1,16 +1,75 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# ☕ Tui Coffee Shop
 
-Currently, two official plugins are available:
+A responsive coffee shop website built with React,
+JavaScript, CSS, and Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project was created to practice modern
+frontend web development.
 
-## React Compiler
+## 🌐 Live Website
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+https://tui-cafe-wfzt.vercel.app/
 
-## Expanding the Oxlint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Responsive Coffee Menu
+- Shopping Cart
+- Add and Remove Product Quantities
+- Automatic Total Price Calculation
+- Demo Checkout Form
+- Demo Order Confirmation
+- Order History using LocalStorage
+- Mobile-Friendly Design
+
+## 🛠️ Technologies Used
+
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- LocalStorage
+- Git & GitHub
+- Vercel
+
+
+
+## 📸 Screenshots
+
+### Home Page
+
+![Tui Coffee Shop Home](./public/screenshots/home.png)
+
+### Coffee Menu
+
+![Coffee Menu](./public/screenshots/menu.png)
+
+### Demo Checkout
+
+![Demo Checkout](./public/screenshots/checkout.png)
+
+
+## 🚀 Run Locally
+
+1. Clone the repository.
+2. Install dependencies:
+
+    npm install
+
+3. Start the development server:
+
+    npm run dev
+
+## 📌 Project Status
+
+Completed — Portfolio Demo V1.0
+
+This website is a demonstration project.
+No real purchases or payments are processed.
+
+## 👨‍💻 Developer
+
+Developed by Tui.
+
+GitHub: https://github.com/Tui-Satit
